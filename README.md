@@ -6,7 +6,7 @@
                     arturo@github
        /\           ------------------------------
       /  \          OS:       Linux
-     /\   \         Role:     Full-Stack Developer
+     /\   \        
     /      \        Langs:    ES (Native) / EN (Tech)
    /   ,,   \       Frontend: TypeScript · React · Vue
   /   |  |  -\      Backend:  NestJS · Node.js · Python · PHP
